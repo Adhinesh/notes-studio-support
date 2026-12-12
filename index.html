@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Customer Support | Notes Studio for Mac</title>
+  <meta name="description" content="Get support for Notes Studio on macOS: two-page PDF reader with page thumbnails, rich notes, diagrams, Study Assistant, Nearby Wi-Fi Collaboration, and iCloud Drive backups.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="support.js" defer></script>
+</head>
+<body>
+  <a href="#main-heading" class="skip-link visually-hidden">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/favicon.svg" alt="" width="28" height="28">
+        <span>Notes Studio Support</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="index.html" aria-current="page">Support</a></li>
+          <li><a href="#topics">Topics</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#shortcuts">Shortcuts</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-main">
+    <section class="hero-card" aria-labelledby="main-heading">
+      <div class="hero-copy">
+        <span class="badge-pill">macOS 26.0+ · Spatial Study Workspace</span>
+        <h1 id="main-heading" tabindex="-1">How can we help with Notes Studio?</h1>
+        <p class="lead">
+          Find answers for the two-page PDF reader, spatial canvas, Study Assistant, Nearby Wi-Fi Collaboration, and automatic iCloud Drive backups—or send a support request directly.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">Contact Support</a>
+          <a class="btn btn-secondary" href="#faq">Browse FAQ</a>
+        </div>
+      </div>
+
+      <div class="hero-media">
+        <picture>
+          <source
+            type="image/webp"
+            srcset="assets/promo-banner-836.webp 836w, assets/promo-banner-1672.webp 1672w"
+            sizes="(max-width: 840px) 100vw, 480px">
+          <img
+            src="assets/promo-banner-1200.png"
+            alt="Notes Studio canvas banner showing sticky notes, flowcharts, rich documents, and wired cards"
+            width="1672"
+            height="941"
+            fetchpriority="high">
+        </picture>
+      </div>
+    </section>
+
+    <section id="topics" aria-labelledby="topics-heading">
+      <div class="section-head">
+        <div>
+          <h2 id="topics-heading">Quick Help Topics</h2>
+          <p class="section-desc">Jump straight to setup steps and troubleshooting by feature.</p>
+        </div>
+      </div>
+
+      <div class="topics-grid">
+        <article class="paper-card paper-lime">
+          <span class="card-tag">PDF &amp; Docs</span>
+          <h3>Two-Page Reader &amp; Thumbnails</h3>
+          <p>Switch between two-page spreads and single-page view, browse the left thumbnail sidebar, and jump to any page.</p>
+          <a href="#faq-pdf">Read PDF guide</a>
+        </article>
+
+        <article class="paper-card paper-mint">
+          <span class="card-tag">Apple Intelligence</span>
+          <h3>On-Device Study Assistant</h3>
+          <p>Enable Apple Intelligence in macOS System Settings and ask questions across your notebook’s notes and PDFs.</p>
+          <a href="#faq-assistant">Check requirements</a>
+        </article>
+
+        <article class="paper-card paper-blush">
+          <span class="card-tag">Local Wi-Fi</span>
+          <h3>Nearby Collaboration</h3>
+          <p>Host a shared canvas with an invite code for up to 8 teammates on the same Wi-Fi network—no cloud server needed.</p>
+          <a href="#faq-collab">Troubleshoot Wi-Fi</a>
+        </article>
+
+        <article class="paper-card paper-snow">
+          <span class="card-tag">Backups</span>
+          <h3>iCloud Drive &amp; Restore</h3>
+          <p>Turn on automatic <code>.notesbackup</code> snapshots in Settings and restore notebooks safely alongside existing ones.</p>
+          <a href="#faq-backup">View backup steps</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="faq" class="panel" aria-labelledby="faq-heading">
+      <div class="section-head">
+        <div>
+          <h2 id="faq-heading">Frequently Asked Questions</h2>
+          <p class="section-desc">Filter answers or expand all topics to scan everything at once.</p>
+        </div>
+      </div>
+
+      <div class="faq-controls">
+        <search class="search-wrap">
+          <label for="faq-filter">Filter help topics</label>
+          <input type="search" id="faq-filter" name="q" placeholder="Search PDF, iCloud, Study Assistant, Wi-Fi…" autocomplete="off">
+        </search>
+
+        <div class="faq-toolbar-right">
+          <span id="faq-filter-status" class="status-pill" role="status">6 topics</span>
+          <button type="button" class="btn btn-secondary" commandfor="faq-accordion" command="--toggle-all" aria-expanded="false">
+            <span class="expand">Expand all</span>
+            <span class="collapse">Collapse all</span>
+          </button>
+        </div>
+      </div>
+
+      <section class="faq-list" id="faq-accordion" aria-label="Support answers">
+        <details id="faq-pdf">
+          <summary>How do I use the two-page PDF view and thumbnail sidebar?</summary>
+          <div class="faq-answer">
+            <p>Single-click any PDF card on the canvas for an inline preview, or double-click it (or click the expand icon) to open the full PDF reader.</p>
+            <ul>
+              <li><strong>Two-page or single-page layout:</strong> Use the two-page / single-page toggle in the top bar. Multi-page PDFs open two pages side by side by default.</li>
+              <li><strong>Left-hand page thumbnails:</strong> Click the sidebar icon in the top-left corner to show or hide page thumbnails, and drag the divider edge to resize the sidebar.</li>
+              <li><strong>Quick navigation:</strong> Click any thumbnail, step spreads with <kbd>⌘ [</kbd> and <kbd>⌘ ]</kbd>, or click the page counter (e.g. <code>1–2 / 15</code>) to jump directly to a page number.</li>
+              <li><strong>Zoom:</strong> Use <strong>Fit Width</strong>, <strong>Fit Page</strong>, percentage presets, or <kbd>⌘ -</kbd> / <kbd>⌘ =</kbd>.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details id="faq-assistant">
+          <summary>Why is the Study Assistant unavailable or not answering?</summary>
+          <div class="faq-answer">
+            <p>Study Assistant runs privately on your Mac using Apple Intelligence.</p>
+            <ul>
+              <li>Confirm your Mac supports Apple Intelligence and is running <strong>macOS 26.0 or later</strong>.</li>
+              <li>Open <strong>System Settings &gt; Apple Intelligence &amp; Siri</strong> and ensure Apple Intelligence is turned on and finished downloading.</li>
+              <li>In Notes Studio, open <strong>Settings</strong> (<kbd>⌘ ,</kbd>) &gt; <strong>Canvas</strong> and verify <strong>Show study assistant</strong> is enabled.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details id="faq-collab">
+          <summary>How does Nearby Wi-Fi Collaboration work, and why can’t a Mac connect?</summary>
+          <div class="faq-answer">
+            <p>Collaborate Nearby lets up to 8 peers edit a canvas together over local Wi-Fi without creating an account or using external servers.</p>
+            <ul>
+              <li>Click <strong>Collaborate Nearby</strong> in the sidebar footer or canvas header, choose <strong>Host</strong>, and share the generated invite code.</li>
+              <li>Teammates choose <strong>Join</strong> and paste the full invite code. Both Macs must be on the same local Wi-Fi network.</li>
+              <li>If joining fails or times out, check <strong>System Settings &gt; Privacy &amp; Security &gt; Local Network</strong> and make sure <strong>Notes Studio</strong> is allowed.</li>
+              <li>Note: Canvases containing incompatible external links or attachments cannot be hosted in a shared session.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details id="faq-backup">
+          <summary>How do I back up and restore notebooks with iCloud Drive?</summary>
+          <div class="faq-answer">
+            <p>Notes Studio can save automatic <code>.notesbackup</code> snapshots to your private iCloud Drive folder.</p>
+            <ul>
+              <li>Open <strong>Notes Studio &gt; Settings</strong> (<kbd>⌘ ,</kbd>) and turn on <strong>Automatic Backup</strong> under <strong>iCloud Drive</strong>.</li>
+              <li>To restore notebooks later, open <strong>File &gt; Restore Notes Studio Backup…</strong> from the macOS menu bar and pick your <code>.notesbackup</code> file.</li>
+              <li>Restored notebooks are added beside your current notebooks so your existing work is never overwritten.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details id="faq-canvas">
+          <summary>How do I create notes, tables, diagrams, wires, and webclips?</summary>
+          <div class="faq-answer">
+            <p>Double-click anywhere on the dot-grid canvas to open the creation menu, or drag files directly from Finder onto the canvas.</p>
+            <ul>
+              <li><strong>Rich Notes:</strong> Format headings, fonts, highlights, draggable tables, and inline images in the Note Reader.</li>
+              <li><strong>Drawings &amp; Diagrams:</strong> Open <strong>Draw</strong> at the bottom of the canvas to drag or place shapes, lines, arrows, and color swatches.</li>
+              <li><strong>Wires:</strong> Enable <strong>Wires</strong> at the bottom of the canvas and drag between connection ports on items. Wired items also appear in the side rail inside Note Reader for fast jumping.</li>
+              <li><strong>Webclips &amp; Link Previews:</strong> Toggle automatic webpage and YouTube thumbnail fetching in <strong>Settings &gt; Links</strong>.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details id="faq-signin">
+          <summary>Is Sign in with Apple required, and why might it say it’s unavailable?</summary>
+          <div class="faq-answer">
+            <p>No—Sign in with Apple is completely optional. All core Notes Studio features work offline without signing in.</p>
+            <p>Sign in with Apple in <strong>Settings &gt; Apple Account</strong> is available in the Mac App Store release and stores your local profile strictly in macOS Keychain.</p>
+          </div>
+        </details>
+      </section>
+    </section>
+
+    <section id="shortcuts" class="panel" aria-labelledby="shortcuts-heading">
+      <div class="section-head">
+        <div>
+          <h2 id="shortcuts-heading">Keyboard Shortcuts &amp; Gestures</h2>
+          <p class="section-desc">Quick controls across the canvas, Note Reader, and PDF Reader.</p>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption>Essential keyboard shortcuts and canvas interactions in Notes Studio.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Shortcut</th>
+              <th scope="col">Action</th>
+              <th scope="col">Where it applies</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><kbd>⌘ N</kbd></td>
+              <td>Create a new Note</td>
+              <td>Canvas</td>
+            </tr>
+            <tr>
+              <td><kbd>⇧ ⌘ N</kbd></td>
+              <td>Create a new Sticky Note</td>
+              <td>Canvas</td>
+            </tr>
+            <tr>
+              <td><kbd>⌘ ,</kbd></td>
+              <td>Open Notes Studio Settings</td>
+              <td>Anywhere</td>
+            </tr>
+            <tr>
+              <td><kbd>⌘ B</kbd></td>
+              <td>Toggle Bold formatting</td>
+              <td>Note Editor</td>
+            </tr>
+            <tr>
+              <td><kbd>⌘ [</kbd> / <kbd>⌘ ]</kbd></td>
+              <td>Previous / Next PDF page or two-page spread</td>
+              <td>PDF Reader</td>
+            </tr>
+            <tr>
+              <td><kbd>⌘ -</kbd> / <kbd>⌘ =</kbd></td>
+              <td>Zoom out / Zoom in</td>
+              <td>PDF Reader</td>
+            </tr>
+            <tr>
+              <td><kbd>Esc</kbd></td>
+              <td>Return to canvas or exit active tool/folder</td>
+              <td>Readers, Draw, Wires, Folders</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="contact" class="panel" aria-labelledby="contact-heading">
+      <div class="section-head">
+        <div>
+          <h2 id="contact-heading">Contact Support</h2>
+          <p class="section-desc">Send us a question, bug report, or feature suggestion and we’ll be happy to help.</p>
+        </div>
+      </div>
+
+      <div class="support-grid">
+        <form id="support-form" class="support-form" aria-labelledby="contact-heading" novalidate>
+          <div class="field">
+            <label for="support-name">Your name (optional)</label>
+            <input id="support-name" name="name" type="text" autocomplete="name" enterkeyhint="next">
+          </div>
+
+          <div class="field">
+            <label for="support-email">Email address (optional)</label>
+            <span id="email-hint" class="hint">Format: you@example.com — include if you’d like a reply.</span>
+            <input
+              id="support-email"
+              name="email"
+              type="email"
+              inputmode="email"
+              autocomplete="email"
+              autocorrect="off"
+              autocapitalize="none"
+              spellcheck="false"
+              aria-describedby="email-hint"
+              data-error="email-error"
+              enterkeyhint="next">
+            <span id="email-error" class="error-msg">Enter a valid email address in the format you@example.com.</span>
+          </div>
+
+          <div class="field">
+            <label for="support-topic">Topic <span aria-hidden="true">*</span></label>
+            <select id="support-topic" name="topic" required data-error="topic-error">
+              <option value="PDF & Document Reader">PDF &amp; Document Reader</option>
+              <option value="Canvas, Notes & Diagrams">Canvas, Notes &amp; Diagrams</option>
+              <option value="Study Assistant (Apple Intelligence)">Study Assistant (Apple Intelligence)</option>
+              <option value="Nearby Wi-Fi Collaboration">Nearby Wi-Fi Collaboration</option>
+              <option value="iCloud Drive Backup & Restore">iCloud Drive Backup &amp; Restore</option>
+              <option value="Bug Report">Bug Report</option>
+              <option value="Feature Request">Feature Request</option>
+            </select>
+            <span id="topic-error" class="error-msg">Please select a support topic.</span>
+          </div>
+
+          <div class="field">
+            <label for="support-macos">macOS version (optional)</label>
+            <span id="macos-hint" class="hint">Example: macOS 26.0 on MacBook Air</span>
+            <input id="support-macos" name="macos" type="text" aria-describedby="macos-hint" enterkeyhint="next">
+          </div>
+
+          <div class="field">
+            <label for="support-subject">Subject <span aria-hidden="true">*</span></label>
+            <span id="subject-hint" class="hint">A brief summary of your question or issue (at least 4 characters).</span>
+            <input
+              id="support-subject"
+              name="subject"
+              type="text"
+              required
+              minlength="4"
+              maxlength="120"
+              aria-describedby="subject-hint"
+              data-error="subject-error"
+              enterkeyhint="next">
+            <span id="subject-error" class="error-msg">Enter a subject of at least 4 characters.</span>
+          </div>
+
+          <div class="field">
+            <label for="support-details">Details <span aria-hidden="true">*</span></label>
+            <span id="details-hint" class="hint">Include what you expected to happen and any steps to reproduce (at least 10 characters).</span>
+            <textarea
+              id="support-details"
+              name="details"
+              required
+              minlength="10"
+              maxlength="4000"
+              aria-describedby="details-hint"
+              data-error="details-error"></textarea>
+            <span id="details-error" class="error-msg">Please describe your question or issue in at least 10 characters.</span>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Send Support Request</button>
+            <button type="button" id="copy-summary-btn" class="btn btn-secondary">Copy Summary</button>
+          </div>
+
+          <p id="form-feedback" class="form-feedback" role="status"></p>
+        </form>
+
+        <aside class="aside-stack" aria-label="Additional support options">
+          <div class="aside-box">
+            <h3>Before You Write</h3>
+            <p>Many common setup questions for PDF two-page view, Apple Intelligence, Nearby Wi-Fi Collaboration, and iCloud backups are answered right above.</p>
+            <a class="btn btn-secondary" href="#faq">Browse FAQ</a>
+          </div>
+
+          <div class="aside-box">
+            <h3>Include Helpful Details</h3>
+            <p>For faster troubleshooting, mention your macOS version (Apple menu &gt; About This Mac), whether Apple Intelligence is enabled, and the file type if an attachment was involved.</p>
+          </div>
+
+          <div class="aside-box">
+            <h3>Privacy &amp; Your Data</h3>
+            <p>Notes Studio stores your notebooks on your Mac with optional iCloud Drive backup and zero third-party tracking.</p>
+            <a href="privacy.html">Read the Privacy Policy</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Dhinesh A. Notes Studio for macOS.</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Support</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
