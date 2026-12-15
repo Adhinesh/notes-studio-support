@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light dark">
-  <title>Customer Support | Notes Studio for Mac</title>
+  <title>Customer Support | Notes Studio</title>
   <meta name="description" content="Get support for Notes Studio on macOS: two-page PDF reader with page thumbnails, rich notes, diagrams, Study Assistant, Nearby Wi-Fi Collaboration, and iCloud Drive backups.">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="stylesheet" href="styles.css">
@@ -266,87 +266,12 @@
       </div>
 
       <div class="support-grid">
-        <form id="support-form" class="support-form" aria-labelledby="contact-heading" novalidate>
-          <div class="field">
-            <label for="support-name">Your name (optional)</label>
-            <input id="support-name" name="name" type="text" autocomplete="name" enterkeyhint="next">
-          </div>
-
-          <div class="field">
-            <label for="support-email">Email address (optional)</label>
-            <span id="email-hint" class="hint">Format: you@example.com — include if you’d like a reply.</span>
-            <input
-              id="support-email"
-              name="email"
-              type="email"
-              inputmode="email"
-              autocomplete="email"
-              autocorrect="off"
-              autocapitalize="none"
-              spellcheck="false"
-              aria-describedby="email-hint"
-              data-error="email-error"
-              enterkeyhint="next">
-            <span id="email-error" class="error-msg">Enter a valid email address in the format you@example.com.</span>
-          </div>
-
-          <div class="field">
-            <label for="support-topic">Topic <span aria-hidden="true">*</span></label>
-            <select id="support-topic" name="topic" required data-error="topic-error">
-              <option value="PDF & Document Reader">PDF &amp; Document Reader</option>
-              <option value="Canvas, Notes & Diagrams">Canvas, Notes &amp; Diagrams</option>
-              <option value="Study Assistant (Apple Intelligence)">Study Assistant (Apple Intelligence)</option>
-              <option value="Nearby Wi-Fi Collaboration">Nearby Wi-Fi Collaboration</option>
-              <option value="iCloud Drive Backup & Restore">iCloud Drive Backup &amp; Restore</option>
-              <option value="Bug Report">Bug Report</option>
-              <option value="Feature Request">Feature Request</option>
-            </select>
-            <span id="topic-error" class="error-msg">Please select a support topic.</span>
-          </div>
-
-          <div class="field">
-            <label for="support-macos">macOS version (optional)</label>
-            <span id="macos-hint" class="hint">Example: macOS 26.0 on MacBook Air</span>
-            <input id="support-macos" name="macos" type="text" aria-describedby="macos-hint" enterkeyhint="next">
-          </div>
-
-          <div class="field">
-            <label for="support-subject">Subject <span aria-hidden="true">*</span></label>
-            <span id="subject-hint" class="hint">A brief summary of your question or issue (at least 4 characters).</span>
-            <input
-              id="support-subject"
-              name="subject"
-              type="text"
-              required
-              minlength="4"
-              maxlength="120"
-              aria-describedby="subject-hint"
-              data-error="subject-error"
-              enterkeyhint="next">
-            <span id="subject-error" class="error-msg">Enter a subject of at least 4 characters.</span>
-          </div>
-
-          <div class="field">
-            <label for="support-details">Details <span aria-hidden="true">*</span></label>
-            <span id="details-hint" class="hint">Include what you expected to happen and any steps to reproduce (at least 10 characters).</span>
-            <textarea
-              id="support-details"
-              name="details"
-              required
-              minlength="10"
-              maxlength="4000"
-              aria-describedby="details-hint"
-              data-error="details-error"></textarea>
-            <span id="details-error" class="error-msg">Please describe your question or issue in at least 10 characters.</span>
-          </div>
-
-          <div class="form-actions">
-            <button type="submit" class="btn btn-primary">Send Support Request</button>
-            <button type="button" id="copy-summary-btn" class="btn btn-secondary">Copy Summary</button>
-          </div>
-
-          <p id="form-feedback" class="form-feedback" role="status"></p>
-        </form>
+        <div class="aside-box">
+          <h3>Get Help on GitHub</h3>
+          <p>Ask a question, report a bug, or suggest a feature in the Notes Studio support tracker. You’ll need a GitHub account to post.</p>
+          <p>Issues are public. Keep personal information and private notes out of your report.</p>
+          <a class="btn btn-primary" href="https://github.com/Adhinesh/notes-studio-support/issues">Contact Support on GitHub</a>
+        </div>
 
         <aside class="aside-stack" aria-label="Additional support options">
           <div class="aside-box">
@@ -357,12 +282,12 @@
 
           <div class="aside-box">
             <h3>Include Helpful Details</h3>
-            <p>For faster troubleshooting, mention your macOS version (Apple menu &gt; About This Mac), whether Apple Intelligence is enabled, and the file type if an attachment was involved.</p>
+            <p>For faster troubleshooting, include your device model, iOS, iPadOS, or macOS version, and the steps to reproduce the issue.</p>
           </div>
 
           <div class="aside-box">
             <h3>Privacy &amp; Your Data</h3>
-            <p>Notes Studio stores your notebooks on your Mac with optional iCloud Drive backup and zero third-party tracking.</p>
+            <p>Notes Studio stores notebooks on your device and offers optional iCloud Drive backup.</p>
             <a href="privacy.html">Read the Privacy Policy</a>
           </div>
         </aside>
@@ -372,7 +297,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>&copy; 2026 Dhinesh A. Notes Studio for macOS.</p>
+      <p>&copy; 2026 Dhinesh A. Notes Studio.</p>
       <ul class="footer-links">
         <li><a href="index.html">Support</a></li>
         <li><a href="#faq">FAQ</a></li>
